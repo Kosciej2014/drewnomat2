@@ -21,7 +21,7 @@ class Product(models.Model):
     owner = models.ForeignKey(User, on_delete=models.CASCADE, related_name='products')
 
     # Podstawowe informacje
-    title = models.CharField(max_length=255, verbose_name='Tytuł')
+    title = models.CharField(max_length=16, verbose_name='Tytuł')
     description = models.TextField(verbose_name='Opis')
     category = models.CharField(max_length=50, choices=CATEGORY_CHOICES, default='inne')
 
